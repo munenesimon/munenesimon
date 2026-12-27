@@ -67,12 +67,7 @@ principles: [local-first, explainable scoring, privacy by default]
 ### `> ./stats --theme=deep-blue`
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=munenesimon&show_icons=true&hide_border=true&bg_color=0d1117&title_color=38bdf8&icon_color=38bdf8&text_color=c9d1d9&ring_color=38bdf8&count_private=true" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=munenesimon&layout=compact&hide_border=true&bg_color=0d1117&title_color=38bdf8&text_color=c9d1d9" alt="Top languages" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=munenesimon&bg_color=0d1117&color=7dd3fc&line=38bdf8&point=e0f2fe&area=true&area_color=1e3a8a&hide_border=true" alt="Contribution graph" width="100%" />
+  <img src="https://streak-stats.demolab.com?user=munenesimon&hide_border=true&background=0D1117&ring=38BDF8&fire=38BDF8&currStreakNum=E0F2FE&sideNums=E0F2FE&currStreakLabel=38BDF8&sideLabels=7DD3FC&dates=64748B&stroke=1E3A8A" alt="GitHub contribution streak" />
 </p>
 
 ---
