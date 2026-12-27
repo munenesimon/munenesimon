@@ -1,15 +1,16 @@
 <p align="center">
-  <img src="assets/banner.jpg" alt="Simon Munene — Cybersecurity · GRC · Risk Intelligence · Threat Triage" width="100%" />
+  <img src="assets/banner.jpg" alt="Simon Munene — Information Security · SOC · Threat Intelligence · GRC" width="100%" />
 </p>
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=38BDF8&center=true&vCenter=true&width=620&lines=Growing+into+Governance%2C+Risk+%26+Compliance;Phishing+investigation+%26+incident+triage;Graph-based+cyber+risk+intelligence;NIST+%C2%B7+CIS+%C2%B7+ISO+27001+%C2%B7+Kenya+DPA;Local-first%2C+explainable%2C+no+black+boxes" alt="Typing intro" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=38BDF8&center=true&vCenter=true&width=620&lines=Security+operations+%26+incident+triage;Threat+intelligence+%26+phishing+triage;Growing+into+Governance%2C+Risk+%26+Compliance;Graph-based+cyber+risk+intelligence;NIST+%C2%B7+CIS+%C2%B7+ISO+27001+%C2%B7+Kenya+DPA;Local-first%2C+explainable%2C+no+black+boxes" alt="Typing intro" />
   </a>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Focus-Blue%20Team-0b1d3a?style=for-the-badge&logo=shield&logoColor=38bdf8&labelColor=0d1117" />
+  <img src="https://img.shields.io/badge/Open%20to-SOC%20%26%20GRC%20roles-0b1d3a?style=for-the-badge&logo=shield&logoColor=38bdf8&labelColor=0d1117" />
+  <img src="https://img.shields.io/badge/Focus-Threat%20Intel-0b1d3a?style=for-the-badge&logo=virustotal&logoColor=38bdf8&labelColor=0d1117" />
   <img src="https://img.shields.io/badge/GRC-Risk%20%26%20Compliance-0b1d3a?style=for-the-badge&logo=checkmarx&logoColor=38bdf8&labelColor=0d1117" />
   <img src="https://img.shields.io/badge/Based%20in-Kenya-0b1d3a?style=for-the-badge&logo=googlemaps&logoColor=38bdf8&labelColor=0d1117" />
 </p>
@@ -18,11 +19,13 @@
 
 ### `> whoami`
 
-I'm working towards a career in **Governance, Risk & Compliance (GRC)**, coming at it from the technical side. I build security tools that show their reasoning. My work sits where **threat analysis** meets **risk and compliance**: taking raw signals (a suspicious email, a failed control, a CVE) and turning them into something an analyst, an auditor or a board can act on.
+I'm an information security practitioner with hands-on **SOC and threat intelligence** skills, and I'm growing into **Governance, Risk & Compliance (GRC)**. I build security tools that show their reasoning, so I know first-hand how threats are detected and investigated, and I use that to judge risk. My work sits where **threat analysis** meets **risk and compliance**: taking raw signals (a suspicious email, a failed control, a CVE) and turning them into something an analyst, an auditor or a board can act on.
 
 ```yaml
-goal:       Governance, Risk & Compliance (GRC)
-focus:      [cyber risk management, control mapping, compliance gap analysis, phishing triage]
+hands-on:   [SOC operations, incident triage, phishing analysis, threat intelligence]
+growing:    Governance, Risk & Compliance (GRC)
+focus:      [cyber risk management, control mapping, compliance gap analysis, security monitoring]
+tools:      [Wazuh, YARA, ClamAV, AbuseIPDB, AlienVault OTX, VirusTotal, URLScan]
 frameworks: [NIST CSF, NIST 800-53, CIS Controls, ISO/IEC 27001, PCI DSS, SOC 2, Kenya DPA]
 principles: [local-first, explainable scoring, privacy by default]
 ```
@@ -73,5 +76,5 @@ principles: [local-first, explainable scoring, privacy by default]
 ---
 
 <p align="center">
-  <code>[ access granted ]</code> &nbsp;·&nbsp; Open to GRC opportunities and collaboration on risk, compliance and blue-team tooling in East Africa.
+  <code>[ access granted ]</code> &nbsp;·&nbsp; Open to SOC analyst and GRC opportunities, and collaboration on threat intelligence and blue-team tooling in East Africa.
 </p>
