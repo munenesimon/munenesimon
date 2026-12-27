@@ -11,6 +11,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Open%20to-SOC%20%26%20GRC%20roles-0b1d3a?style=for-the-badge&logo=shield&logoColor=38bdf8&labelColor=0d1117" />
   <img src="https://img.shields.io/badge/Focus-Threat%20Intel-0b1d3a?style=for-the-badge&logo=virustotal&logoColor=38bdf8&labelColor=0d1117" />
+  <img src="https://img.shields.io/badge/CompTIA-CySA%2B%20Certified-0b1d3a?style=for-the-badge&logo=comptia&logoColor=38bdf8&labelColor=0d1117" />
   <img src="https://img.shields.io/badge/GRC-Risk%20%26%20Compliance-0b1d3a?style=for-the-badge&logo=checkmarx&logoColor=38bdf8&labelColor=0d1117" />
   <img src="https://img.shields.io/badge/Based%20in-Kenya-0b1d3a?style=for-the-badge&logo=googlemaps&logoColor=38bdf8&labelColor=0d1117" />
 </p>
@@ -25,6 +26,7 @@ I'm an information security practitioner with hands-on **SOC and threat intellig
 hands-on:   [SOC operations, incident triage, phishing analysis, threat intelligence]
 growing:    Governance, Risk & Compliance (GRC)
 focus:      [cyber risk management, control mapping, compliance gap analysis, security monitoring]
+certs:      [CompTIA CySA+]
 tools:      [Wazuh, YARA, ClamAV, AbuseIPDB, AlienVault OTX, VirusTotal, URLScan]
 frameworks: [NIST CSF, NIST 800-53, CIS Controls, ISO/IEC 27001, PCI DSS, SOC 2, Kenya DPA]
 principles: [local-first, explainable scoring, privacy by default]
